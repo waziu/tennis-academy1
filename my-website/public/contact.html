@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><a href="/home.html" style="color:#fbbf24;font-weight:bold;text-decoration:none;">MyWebsite</a></div>
+            <div>
+                <a href="/my-website/public/home.html">Home</a>
+            <a href="/my-website/public/services.html">Services</a>
+            <a href="/my-website/public/about.html">About Us</a>
+            <a href="/my-website/public/contact.html">Contact Us</a>
+            <a href="/my-website/public/login.html">Login</a>
+            <a href="/my-website/public/signup.html">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h1>Contact Us</h1>
+            <p>We would love to hear from you! Fill out the form below.</p>
+            <form action="/contact" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"><a href="/home">MyWebsite</a></div>
+      <div>
+       <a href="/my-website/public/home.html">Home</a>
+            <a href="/my-website/public/services.html">Services</a>
+            <a href="/my-website/public/about.html">About Us</a>
+            <a href="/my-website/public/contact.html">Contact Us</a>
+            <a href="/my-website/public/login.html">Login</a>
+            <a href="/my-website/public/signup.html">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="fade-in">
+    <section class="form-section">
+      <h1>Create Your Account</h1>
+      <form action="/signup" method="POST">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Sign Up</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
